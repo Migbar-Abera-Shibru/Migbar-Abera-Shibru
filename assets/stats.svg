@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-label="GitHub activity summary">
+<title>GitHub activity summary</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinR{to{transform:rotate(-360deg)}}
+@keyframes sweep{0%{transform:translateX(-40%)}100%{transform:translateX(140%)}}
+.fu{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) both}
+.fi{animation:fadeIn 1.2s ease both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#60a5fa" stop-opacity=".55"/>
+  <stop offset=".5" stop-color="#1b2640" stop-opacity="1"/>
+  <stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.15" cy="0.0" r=".8">
+  <stop offset="0" stop-color="#1d3b7a" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#060a14" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+</pattern>
+<clipPath id="card"><rect x="1" y="1" width="1198" height="368" rx="22"/></clipPath>
+
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#60a5fa" stop-opacity=".45"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="lineG" x1="0" x2="1">
+  <stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+<clipPath id="reveal"><rect x="0" y="0" width="0" height="370">
+  <animate attributeName="width" from="0" to="1200" dur="2.2s" begin=".3s" fill="freeze"
+           calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect></clipPath>
+</defs>
+
+<rect x="1" y="1" width="1198" height="368" rx="22" fill="#060a14"/>
+<g clip-path="url(#card)"><rect width="1200" height="370" fill="url(#glow)"/><rect width="1200" height="370" fill="url(#grid)"/></g>
+<rect x="1" y="1" width="1198" height="368" rx="22" fill="none" stroke="url(#stroke)" stroke-width="1.5"/>
+<text x="48" y="58" class="mono fi" font-size="13" letter-spacing="4" fill="#93a3c0">LIVE SIGNAL</text>
+<text x="48" y="98" class="mono fu" font-size="27" fill="#e8eefa">Momentum, measured</text>
+<line x1="48" y1="124" x2="1152" y2="124" stroke="#1b2640" stroke-dasharray="10 12"/>
+<text x="1160" y="346" text-anchor="end" class="mono" font-size="11" fill="#56658a">preview data · updated 12 Dec 2026</text>
+<g class="fu" style="animation-delay:0.10s"><circle cx="53" cy="160" r="4" fill="#60a5fa" class="dot" style="animation-delay:0.0s"/><text x="66" y="165" class="mono" font-size="12" letter-spacing="2.5" fill="#93a3c0">CONTRIBUTIONS · 1Y</text><text x="48" y="216" class="mono" font-size="44" fill="#e8eefa">291</text></g>
+<g class="fu" style="animation-delay:0.20s"><circle cx="274" cy="160" r="4" fill="#a78bfa" class="dot" style="animation-delay:0.3s"/><text x="287" y="165" class="mono" font-size="12" letter-spacing="2.5" fill="#93a3c0">ACTIVE DAYS</text><text x="269" y="216" class="mono" font-size="44" fill="#e8eefa">94</text></g>
+<g class="fu" style="animation-delay:0.30s"><circle cx="495" cy="160" r="4" fill="#34d399" class="dot" style="animation-delay:0.6s"/><text x="508" y="165" class="mono" font-size="12" letter-spacing="2.5" fill="#93a3c0">CURRENT STREAK</text><text x="490" y="216" class="mono" font-size="44" fill="#e8eefa">6d</text></g>
+<g class="fu" style="animation-delay:0.40s"><circle cx="715" cy="160" r="4" fill="#fbbf24" class="dot" style="animation-delay:0.9s"/><text x="728" y="165" class="mono" font-size="12" letter-spacing="2.5" fill="#93a3c0">LONGEST STREAK</text><text x="710" y="216" class="mono" font-size="44" fill="#e8eefa">6d</text></g>
+<g class="fu" style="animation-delay:0.50s"><circle cx="936" cy="160" r="4" fill="#60a5fa" class="dot" style="animation-delay:1.2s"/><text x="949" y="165" class="mono" font-size="12" letter-spacing="2.5" fill="#93a3c0">PUBLIC REPOS</text><text x="931" y="216" class="mono" font-size="44" fill="#e8eefa">34</text></g>
+<line x1="48" y1="318" x2="1152" y2="318" stroke="#1b2640"/>
+<g clip-path="url(#reveal)"><path d="M48.0,318.0 L69.2,313.5 L90.5,318.0 L111.7,318.0 L132.9,318.0 L154.2,315.8 L175.4,318.0 L196.6,318.0 L217.8,318.0 L239.1,318.0 L260.3,318.0 L281.5,306.8 L302.8,318.0 L324.0,318.0 L345.2,300.1 L366.5,318.0 L387.7,318.0 L408.9,318.0 L430.2,318.0 L451.4,318.0 L472.6,318.0 L493.8,318.0 L515.1,318.0 L536.3,315.8 L557.5,318.0 L578.8,318.0 L600.0,318.0 L621.2,318.0 L642.5,313.5 L663.7,262.0 L684.9,291.1 L706.2,293.4 L727.4,300.1 L748.6,291.1 L769.8,300.1 L791.1,291.1 L812.3,282.2 L833.5,300.1 L854.8,284.4 L876.0,313.5 L897.2,306.8 L918.5,295.6 L939.7,311.3 L960.9,286.6 L982.2,264.2 L1003.4,311.3 L1024.6,304.6 L1045.8,295.6 L1067.1,288.9 L1088.3,275.4 L1109.5,304.6 L1130.8,295.6 L1152.0,273.2 L1152.0,318 L48,318 Z" fill="url(#area)"/><path d="M48.0,318.0 L69.2,313.5 L90.5,318.0 L111.7,318.0 L132.9,318.0 L154.2,315.8 L175.4,318.0 L196.6,318.0 L217.8,318.0 L239.1,318.0 L260.3,318.0 L281.5,306.8 L302.8,318.0 L324.0,318.0 L345.2,300.1 L366.5,318.0 L387.7,318.0 L408.9,318.0 L430.2,318.0 L451.4,318.0 L472.6,318.0 L493.8,318.0 L515.1,318.0 L536.3,315.8 L557.5,318.0 L578.8,318.0 L600.0,318.0 L621.2,318.0 L642.5,313.5 L663.7,262.0 L684.9,291.1 L706.2,293.4 L727.4,300.1 L748.6,291.1 L769.8,300.1 L791.1,291.1 L812.3,282.2 L833.5,300.1 L854.8,284.4 L876.0,313.5 L897.2,306.8 L918.5,295.6 L939.7,311.3 L960.9,286.6 L982.2,264.2 L1003.4,311.3 L1024.6,304.6 L1045.8,295.6 L1067.1,288.9 L1088.3,275.4 L1109.5,304.6 L1130.8,295.6 L1152.0,273.2" fill="none" stroke="url(#lineG)" stroke-width="2" stroke-linejoin="round"/></g>
+<g class="fi" style="animation-delay:2s"><circle cx="663.7" cy="262.0" r="4" fill="#e8eefa"/><text x="673.7" y="266.0" text-anchor="start" class="mono" font-size="11" fill="#93a3c0">peak week · 25</text></g>
+</svg>

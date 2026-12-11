@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Migbar Abera Shibru — profile banner">
+<title>Migbar Abera Shibru — profile banner</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinR{to{transform:rotate(-360deg)}}
+@keyframes sweep{0%{transform:translateX(-40%)}100%{transform:translateX(140%)}}
+.fu{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) both}
+.fi{animation:fadeIn 1.2s ease both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.orb1{transform-origin:950px 220px;animation:spin 38s linear infinite}
+.orb2{transform-origin:950px 220px;animation:spinR 60s linear infinite}
+.orb3{transform-origin:950px 220px;animation:spin 90s linear infinite}
+.core{transform-origin:950px 220px;animation:pulse 4s ease-in-out infinite}
+.tw{animation:twinkle 3s ease-in-out infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+.blink{animation:pulse 1s steps(2,start) infinite}
+</style>
+<defs>
+<linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#60a5fa" stop-opacity=".55"/>
+  <stop offset=".5" stop-color="#1b2640" stop-opacity="1"/>
+  <stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.8" cy="0.45" r=".8">
+  <stop offset="0" stop-color="#1d3b7a" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#060a14" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+</pattern>
+<clipPath id="card"><rect x="1" y="1" width="1198" height="438" rx="22"/></clipPath>
+
+<linearGradient id="nameGrad" x1="0" x2="1">
+  <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bcd4ff"/>
+</linearGradient>
+<radialGradient id="coreGrad">
+  <stop offset="0" stop-color="#60a5fa" stop-opacity=".9"/>
+  <stop offset=".6" stop-color="#2546a8" stop-opacity=".35"/>
+  <stop offset="1" stop-color="#060a14" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="scan" x1="0" x2="1">
+  <stop offset="0" stop-color="#60a5fa" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#60a5fa" stop-opacity=".8"/>
+  <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="orbClip"><circle cx="950" cy="220" r="196"/></clipPath>
+</defs>
+
+<rect x="1" y="1" width="1198" height="438" rx="22" fill="#060a14"/>
+<g clip-path="url(#card)"><rect width="1200" height="440" fill="url(#glow)"/><rect width="1200" height="440" fill="url(#grid)"/></g>
+<rect x="1" y="1" width="1198" height="438" rx="22" fill="none" stroke="url(#stroke)" stroke-width="1.5"/>
+<g class="fi"><circle cx="54" cy="72" r="5" fill="#34d399" class="dot"/><text x="70" y="77" class="mono" font-size="14" letter-spacing="4" fill="#93a3c0">ADDIS ABABA, ETHIOPIA  ·  UTC+3</text></g>
+<text x="48" y="158" class="sans fu" font-size="60" font-weight="700" fill="url(#nameGrad)" letter-spacing="-1">Migbar Abera Shibru</text>
+<text x="48" y="222" class="mono" font-size="26" fill="#34d399">&gt;</text>
+<clipPath id="role0"><rect x="82" y="196" height="36" width="0"><animate attributeName="width" values="0;0;222;222;0;0" keyTimes="0.0000;0.0001;0.0813;0.2062;0.2313;1.0000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><text x="82" y="222" class="mono" font-size="26" fill="#60a5fa" clip-path="url(#role0)">AI/ML engineer</text><rect y="200" width="13" height="26" fill="#60a5fa" opacity="0"><animate attributeName="x" values="82;82;304;304;82;82" keyTimes="0.0000;0.0001;0.0813;0.2062;0.2313;1.0000" dur="16.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0.0000;0.0001;0.0813;0.2062;0.2313;1.0000" dur="16.0s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<clipPath id="role1"><rect x="82" y="196" height="36" width="0"><animate attributeName="width" values="0;0;285;285;0;0" keyTimes="0.0000;0.2500;0.3312;0.4562;0.4813;1.0000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><text x="82" y="222" class="mono" font-size="26" fill="#60a5fa" clip-path="url(#role1)">full-stack builder</text><rect y="200" width="13" height="26" fill="#60a5fa" opacity="0"><animate attributeName="x" values="82;82;367;367;82;82" keyTimes="0.0000;0.2500;0.3312;0.4562;0.4813;1.0000" dur="16.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0.0000;0.2500;0.3312;0.4562;0.4813;1.0000" dur="16.0s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<clipPath id="role2"><rect x="82" y="196" height="36" width="0"><animate attributeName="width" values="0;0;347;347;0;0" keyTimes="0.0000;0.5000;0.5813;0.7063;0.7312;1.0000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><text x="82" y="222" class="mono" font-size="26" fill="#60a5fa" clip-path="url(#role2)">competitive programmer</text><rect y="200" width="13" height="26" fill="#60a5fa" opacity="0"><animate attributeName="x" values="82;82;429;429;82;82" keyTimes="0.0000;0.5000;0.5813;0.7063;0.7312;1.0000" dur="16.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0.0000;0.5000;0.5813;0.7063;0.7312;1.0000" dur="16.0s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<clipPath id="role3"><rect x="82" y="196" height="36" width="0"><animate attributeName="width" values="0;0;425;425;0;0" keyTimes="0.0000;0.7500;0.8313;0.9563;0.9812;1.0000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><text x="82" y="222" class="mono" font-size="26" fill="#60a5fa" clip-path="url(#role3)">researcher · multimodal NLP</text><rect y="200" width="13" height="26" fill="#60a5fa" opacity="0"><animate attributeName="x" values="82;82;507;507;82;82" keyTimes="0.0000;0.7500;0.8313;0.9563;0.9812;1.0000" dur="16.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0.0000;0.7500;0.8313;0.9563;0.9812;1.0000" dur="16.0s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="48" y="282" class="sans fu" style="animation-delay:0.25s" font-size="20" fill="#93a3c0">Software engineer turning AI research into tools people</text>
+<text x="48" y="312" class="sans fu" style="animation-delay:0.35s" font-size="20" fill="#93a3c0">actually use, from Amharic NLP to agent planning.</text>
+<g class="fu" style="animation-delay:0.45s"><rect x="48" y="352" width="202" height="34" rx="17" fill="#0a1020" stroke="#1b2640"/><text x="149" y="374" text-anchor="middle" class="mono" font-size="13" fill="#e8eefa">BSc Software Eng · AAU</text></g>
+<g class="fu" style="animation-delay:0.57s"><rect x="259.6" y="352" width="202" height="34" rx="17" fill="#0a1020" stroke="#1b2640"/><text x="360" y="374" text-anchor="middle" class="mono" font-size="13" fill="#e8eefa">Very Great Distinction</text></g>
+<g class="fu" style="animation-delay:0.69s"><rect x="471.20000000000005" y="352" width="61" height="34" rx="17" fill="#0a1020" stroke="#1b2640"/><text x="502" y="374" text-anchor="middle" class="mono" font-size="13" fill="#e8eefa">A2SV</text></g>
+<g class="fu" style="animation-delay:0.81s"><rect x="542.4000000000001" y="352" width="147" height="34" rx="17" fill="#0a1020" stroke="#1b2640"/><text x="616" y="374" text-anchor="middle" class="mono" font-size="13" fill="#e8eefa">Codeforces 1700</text></g>
+<circle cx="950" cy="220" r="150" fill="url(#coreGrad)" opacity=".35"/>
+<circle cx="987.0" cy="161.6" r="1.5" fill="#c7d7ff" class="tw" style="animation-delay:1.66s;animation-duration:4.3s"/>
+<circle cx="970.3" cy="246.5" r="1.2" fill="#c7d7ff" class="tw" style="animation-delay:0.38s;animation-duration:3.5s"/>
+<circle cx="982.3" cy="71.3" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:2.94s;animation-duration:4.3s"/>
+<circle cx="1074.6" cy="269.5" r="1.5" fill="#c7d7ff" class="tw" style="animation-delay:2.92s;animation-duration:2.8s"/>
+<circle cx="924.8" cy="286.8" r="1.5" fill="#c7d7ff" class="tw" style="animation-delay:0.15s;animation-duration:4.1s"/>
+<circle cx="949.7" cy="298.4" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:1.64s;animation-duration:4.7s"/>
+<circle cx="801.1" cy="274.9" r="1.2" fill="#c7d7ff" class="tw" style="animation-delay:1.10s;animation-duration:3.7s"/>
+<circle cx="765.5" cy="210.1" r="0.7" fill="#c7d7ff" class="tw" style="animation-delay:2.39s;animation-duration:2.2s"/>
+<circle cx="1060.9" cy="227.4" r="0.9" fill="#c7d7ff" class="tw" style="animation-delay:1.40s;animation-duration:4.4s"/>
+<circle cx="846.5" cy="174.2" r="0.7" fill="#c7d7ff" class="tw" style="animation-delay:0.36s;animation-duration:4.4s"/>
+<circle cx="807.8" cy="298.7" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:0.67s;animation-duration:4.3s"/>
+<circle cx="1025.4" cy="145.1" r="1.6" fill="#c7d7ff" class="tw" style="animation-delay:2.74s;animation-duration:3.4s"/>
+<circle cx="875.5" cy="267.2" r="0.6" fill="#c7d7ff" class="tw" style="animation-delay:1.87s;animation-duration:3.3s"/>
+<circle cx="1004.0" cy="349.2" r="1.1" fill="#c7d7ff" class="tw" style="animation-delay:2.41s;animation-duration:4.3s"/>
+<circle cx="921.7" cy="278.6" r="1.6" fill="#c7d7ff" class="tw" style="animation-delay:2.47s;animation-duration:3.2s"/>
+<circle cx="1044.2" cy="169.1" r="0.7" fill="#c7d7ff" class="tw" style="animation-delay:2.10s;animation-duration:4.1s"/>
+<circle cx="1015.9" cy="183.3" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:2.20s;animation-duration:3.3s"/>
+<circle cx="937.8" cy="39.6" r="1.5" fill="#c7d7ff" class="tw" style="animation-delay:0.55s;animation-duration:3.9s"/>
+<circle cx="889.2" cy="289.2" r="1.0" fill="#c7d7ff" class="tw" style="animation-delay:0.21s;animation-duration:4.3s"/>
+<circle cx="1019.4" cy="168.6" r="1.2" fill="#c7d7ff" class="tw" style="animation-delay:2.99s;animation-duration:3.5s"/>
+<circle cx="857.4" cy="208.8" r="1.0" fill="#c7d7ff" class="tw" style="animation-delay:2.33s;animation-duration:3.6s"/>
+<circle cx="862.6" cy="300.9" r="1.0" fill="#c7d7ff" class="tw" style="animation-delay:2.90s;animation-duration:4.9s"/>
+<circle cx="791.5" cy="191.7" r="1.3" fill="#c7d7ff" class="tw" style="animation-delay:1.28s;animation-duration:5.0s"/>
+<circle cx="1013.7" cy="109.6" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:1.61s;animation-duration:4.3s"/>
+<circle cx="869.2" cy="203.1" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:2.23s;animation-duration:3.5s"/>
+<circle cx="873.6" cy="120.7" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:1.66s;animation-duration:3.5s"/>
+<circle cx="917.5" cy="274.0" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:2.96s;animation-duration:4.0s"/>
+<circle cx="836.7" cy="176.2" r="1.2" fill="#c7d7ff" class="tw" style="animation-delay:2.05s;animation-duration:2.7s"/>
+<circle cx="1096.4" cy="262.7" r="0.6" fill="#c7d7ff" class="tw" style="animation-delay:2.94s;animation-duration:4.8s"/>
+<circle cx="975.0" cy="300.3" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:1.92s;animation-duration:2.1s"/>
+<circle cx="1011.2" cy="306.7" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:2.63s;animation-duration:4.9s"/>
+<circle cx="893.4" cy="57.2" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:2.37s;animation-duration:2.4s"/>
+<circle cx="935.1" cy="279.4" r="1.1" fill="#c7d7ff" class="tw" style="animation-delay:0.24s;animation-duration:2.2s"/>
+<circle cx="1029.2" cy="363.2" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:0.97s;animation-duration:4.0s"/>
+<circle cx="896.6" cy="135.6" r="1.3" fill="#c7d7ff" class="tw" style="animation-delay:2.41s;animation-duration:2.6s"/>
+<circle cx="891.8" cy="179.7" r="0.9" fill="#c7d7ff" class="tw" style="animation-delay:1.09s;animation-duration:3.4s"/>
+<circle cx="879.4" cy="136.6" r="1.4" fill="#c7d7ff" class="tw" style="animation-delay:1.89s;animation-duration:4.8s"/>
+<circle cx="1046.4" cy="206.7" r="1.2" fill="#c7d7ff" class="tw" style="animation-delay:1.69s;animation-duration:3.5s"/>
+<circle cx="928.4" cy="56.4" r="0.9" fill="#c7d7ff" class="tw" style="animation-delay:2.20s;animation-duration:4.2s"/>
+<circle cx="791.9" cy="161.0" r="0.8" fill="#c7d7ff" class="tw" style="animation-delay:1.89s;animation-duration:4.7s"/>
+<circle cx="813.1" cy="97.1" r="1.2" fill="#c7d7ff" class="tw" style="animation-delay:1.31s;animation-duration:4.5s"/>
+<circle cx="946.3" cy="353.0" r="1.5" fill="#c7d7ff" class="tw" style="animation-delay:1.52s;animation-duration:2.3s"/>
+<circle cx="894.9" cy="315.6" r="0.6" fill="#c7d7ff" class="tw" style="animation-delay:1.19s;animation-duration:3.2s"/>
+<circle cx="836.4" cy="143.8" r="0.7" fill="#c7d7ff" class="tw" style="animation-delay:2.20s;animation-duration:4.6s"/>
+<circle cx="811.3" cy="214.2" r="1.1" fill="#c7d7ff" class="tw" style="animation-delay:1.42s;animation-duration:2.7s"/>
+<circle cx="967.1" cy="397.3" r="0.9" fill="#c7d7ff" class="tw" style="animation-delay:1.62s;animation-duration:3.3s"/>
+<circle cx="950" cy="220" r="196" fill="none" stroke="#1b2640"/>
+<g class="orb3"><circle cx="950" cy="220" r="186" fill="none" stroke="#a78bfa" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="120 60 30 90 200 140" /></g>
+<circle cx="950" cy="220" r="70" fill="none" stroke="#2a3a5e" stroke-opacity=".7"/>
+<g class="orb1" style="animation-duration:56s"><circle cx="1000.3" cy="171.4" r="9" fill="#3572A5" opacity=".18"/><circle cx="1000.3" cy="171.4" r="4" fill="#3572A5"/><circle cx="955.0" cy="289.8" r="9" fill="#DA5B0B" opacity=".18"/><circle cx="955.0" cy="289.8" r="4" fill="#DA5B0B"/><circle cx="884.5" cy="195.3" r="9" fill="#3178c6" opacity=".18"/><circle cx="884.5" cy="195.3" r="4" fill="#3178c6"/></g>
+<circle cx="950" cy="220" r="115" fill="none" stroke="#2a3a5e" stroke-opacity=".7"/>
+<g class="orb2" style="animation-duration:83s"><circle cx="1003.3" cy="118.1" r="9" fill="#f1e05a" opacity=".18"/><circle cx="1003.3" cy="118.1" r="4" fill="#f1e05a"/><circle cx="1051.6" cy="273.8" r="9" fill="#663399" opacity=".18"/><circle cx="1051.6" cy="273.8" r="4" fill="#663399"/><circle cx="915.6" cy="329.7" r="9" fill="#e34c26" opacity=".18"/><circle cx="915.6" cy="329.7" r="4" fill="#e34c26"/><circle cx="846.4" cy="170.2" r="9" fill="#3572A5" opacity=".18"/><circle cx="846.4" cy="170.2" r="4" fill="#3572A5"/></g>
+<circle cx="950" cy="220" r="158" fill="none" stroke="#2a3a5e" stroke-opacity=".7"/>
+<g class="orb1" style="animation-duration:78s"><circle cx="796.4" cy="183.1" r="9" fill="#DA5B0B" opacity=".18"/><circle cx="796.4" cy="183.1" r="4" fill="#DA5B0B"/><circle cx="885.0" cy="76.0" r="9" fill="#3178c6" opacity=".18"/><circle cx="885.0" cy="76.0" r="4" fill="#3178c6"/><circle cx="1053.1" cy="100.3" r="9" fill="#f1e05a" opacity=".18"/><circle cx="1053.1" cy="100.3" r="4" fill="#f1e05a"/><circle cx="1098.6" cy="273.7" r="9" fill="#663399" opacity=".18"/><circle cx="1098.6" cy="273.7" r="4" fill="#663399"/><circle cx="861.3" cy="350.7" r="9" fill="#e34c26" opacity=".18"/><circle cx="861.3" cy="350.7" r="4" fill="#e34c26"/></g>
+<circle cx="950" cy="220" r="44" fill="url(#coreGrad)" class="core"/>
+<circle cx="950" cy="220" r="26" fill="#0a1020" stroke="#60a5fa" stroke-opacity=".7"/>
+<text x="950" y="226" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#e8eefa">MA</text>
+<g clip-path="url(#orbClip)"><rect x="754" y="219" width="392" height="2" fill="url(#scan)"><animate attributeName="y" values="40;400;40" dur="9s" repeatCount="indefinite"/></rect></g>
+<text x="1160" y="416" text-anchor="end" class="mono" font-size="12" fill="#56658a">@migbar-abera-shibru</text>
+</svg>
