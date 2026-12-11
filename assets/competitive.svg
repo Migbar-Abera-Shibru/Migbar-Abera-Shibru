@@ -34,7 +34,7 @@
 <g clip-path="url(#card)"><rect width="590" height="370" fill="url(#glow)"/><rect width="590" height="370" fill="url(#grid)"/></g>
 <rect x="1" y="1" width="588" height="368" rx="22" fill="none" stroke="url(#stroke)" stroke-width="1.5"/>
 <text x="48" y="58" class="mono fi" font-size="13" letter-spacing="4" fill="#93a3c0">COMPETITIVE PROGRAMMING</text>
-<text x="550" y="346" text-anchor="end" class="mono" font-size="11" fill="#56658a">updated 12 Dec 2026</text>
+<text x="550" y="346" text-anchor="end" class="mono" font-size="11" fill="#56658a">updated 11 Dec 2026</text>
 <text x="48" y="128" class="mono fu" font-size="58" fill="#e8eefa">1700</text>
 <text x="50" y="156" class="mono fi" font-size="12" letter-spacing="2.5" fill="#fbbf24">CODEFORCES RATING</text>
 <line x1="48" y1="180" x2="542" y2="180" stroke="#1b2640" stroke-dasharray="10 12"/>

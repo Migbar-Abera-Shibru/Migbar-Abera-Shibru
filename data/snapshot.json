@@ -1,6 +1,5 @@
 {
- "sample": true,
- "note": "Preview snapshot: totals from the public profile; daily counts and language bytes approximate. Replaced on the first workflow run.",
+ "sample": false,
  "name": "Migbar Abera Shibru",
  "followers": 0,
  "repo_count": 34,
@@ -9,93 +8,241 @@
   {
    "name": "Python",
    "color": "#3572A5",
-   "bytes": 89000
+   "bytes": 39284836
   },
   {
    "name": "Jupyter Notebook",
    "color": "#DA5B0B",
-   "bytes": 6000
+   "bytes": 2653600
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
-   "bytes": 1300
+   "bytes": 454357
   },
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "bytes": 1100
+   "bytes": 418381
   },
   {
    "name": "CSS",
    "color": "#663399",
-   "bytes": 1000
-  },
-  {
-   "name": "HTML",
-   "color": "#e34c26",
-   "bytes": 800
+   "bytes": 365072
   },
   {
    "name": "C++",
    "color": "#f34b7d",
-   "bytes": 500
+   "bytes": 296314
+  },
+  {
+   "name": "HTML",
+   "color": "#e34c26",
+   "bytes": 184017
+  },
+  {
+   "name": "Cython",
+   "color": "#fedf5b",
+   "bytes": 85214
+  },
+  {
+   "name": "C",
+   "color": "#555555",
+   "bytes": 78156
+  },
+  {
+   "name": "SCSS",
+   "color": "#c6538c",
+   "bytes": 53833
   },
   {
    "name": "PowerShell",
    "color": "#012456",
-   "bytes": 300
+   "bytes": 52156
+  },
+  {
+   "name": "CMake",
+   "color": "#DA3434",
+   "bytes": 18738
+  },
+  {
+   "name": "Roff",
+   "color": "#ecdebe",
+   "bytes": 7889
+  },
+  {
+   "name": "Dart",
+   "color": "#00B4AB",
+   "bytes": 6024
+  },
+  {
+   "name": "Batchfile",
+   "color": "#C1F12E",
+   "bytes": 5333
+  },
+  {
+   "name": "Stata",
+   "color": "#1a5f91",
+   "bytes": 4318
+  },
+  {
+   "name": "Assembly",
+   "color": "#6E4C13",
+   "bytes": 3086
+  },
+  {
+   "name": "Shell",
+   "color": "#89e051",
+   "bytes": 2028
+  },
+  {
+   "name": "Swift",
+   "color": "#F05138",
+   "bytes": 1728
+  },
+  {
+   "name": "Mako",
+   "color": "#7e858d",
+   "bytes": 1371
+  },
+  {
+   "name": "Objective-C",
+   "color": "#438eff",
+   "bytes": 933
+  },
+  {
+   "name": "Java",
+   "color": "#b07219",
+   "bytes": 788
+  },
+  {
+   "name": "Kotlin",
+   "color": "#A97BFF",
+   "bytes": 124
   }
  ],
  "repos": {
+  "Migbar-Abera-Shibru": {
+   "description": "Config files for my GitHub profile.",
+   "url": "https://github.com/Migbar-Abera-Shibru/Migbar-Abera-Shibru",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-12-11T22:19:12Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
   "hyperflow-ai": {
-   "description": "Intelligent enterprise agent planning through schema-aware hypergraphs",
+   "description": "Intelligent enterprise agent planning through schema-aware hypergraphs- agent planning engine that transforms tool-use from sequential trial-and-error into schema-aware, parallelizable execution graphs.",
    "url": "https://github.com/Migbar-Abera-Shibru/hyperflow-ai",
    "fork": false,
    "stars": 0,
-   "pushed_at": "2026-12-01T00:00:00Z",
+   "pushed_at": "2026-12-01T12:21:01Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "neetcode-submissions": {
+   "description": "My NeetCode.io problem submissions",
+   "url": "https://github.com/Migbar-Abera-Shibru/neetcode-submissions",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-11-24T11:25:15Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "imci-hew": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/imci-hew",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-10-06T20:08:56Z",
    "language": "Python",
    "color": "#3572A5",
    "topics": []
   },
   "CGAWM": {
-   "description": "Reproducibility and supporting data for CGAWM",
+   "description": "Reproducibility and supporting data for CGAWM: A Curriculum-Guided Adversarial World Model for Sample-Efficiency Multi-Agent Reinforcement Learning",
    "url": "https://github.com/Migbar-Abera-Shibru/CGAWM",
    "fork": false,
    "stars": 0,
-   "pushed_at": "2026-10-01T00:00:00Z",
+   "pushed_at": "2026-10-01T08:50:07Z",
    "language": "Jupyter Notebook",
    "color": "#DA5B0B",
    "topics": []
   },
+  "ml-research-apprenticeship": {
+   "description": "ml,rl pro",
+   "url": "https://github.com/Migbar-Abera-Shibru/ml-research-apprenticeship",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-09-21T10:53:24Z",
+   "language": null,
+   "color": null,
+   "topics": []
+  },
+  "focusai": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/focusai",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-09-08T19:09:14Z",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "topics": []
+  },
+  "hyperfocus": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/hyperfocus",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-09-05T14:22:09Z",
+   "language": null,
+   "color": null,
+   "topics": []
+  },
   "codeplus": {
-   "description": "CodePlus transforms a GitHub username into a rich, shareable developer intelligence report",
+   "description": "CodePlus transforms a GitHub username into a rich, shareable developer intelligence report \u2014 giving developers, job seekers, and recruiters the insights that GitHub's raw data never surfaces. ",
    "url": "https://github.com/Migbar-Abera-Shibru/codeplus",
    "fork": false,
    "stars": 0,
-   "pushed_at": "2026-08-16T00:00:00Z",
+   "pushed_at": "2026-08-16T15:15:41Z",
    "language": "Python",
    "color": "#3572A5",
    "topics": []
   },
-  "BusAdv-Backend": {
-   "description": "AI-powered backend for business owners",
-   "url": "https://github.com/Migbar-Abera-Shibru/BusAdv-Backend",
+  "focos": {
+   "description": "A personal focus intelligence system that starts with Pomodoro and evolves into an adaptive productivity operating system.",
+   "url": "https://github.com/Migbar-Abera-Shibru/focos",
    "fork": false,
    "stars": 0,
-   "pushed_at": "2025-10-09T00:00:00Z",
-   "language": "Python",
-   "color": "#3572A5",
+   "pushed_at": "2026-08-16T14:20:28Z",
+   "language": "TypeScript",
+   "color": "#3178c6",
    "topics": []
   },
-  "eng-amharic-transcriber": {
-   "description": "Amharic <-> English transcriber",
-   "url": "https://github.com/Migbar-Abera-Shibru/eng-amharic-transcriber",
+  "hotel-backend": {
+   "description": "backend for hospitality ",
+   "url": "https://github.com/Migbar-Abera-Shibru/hotel-backend",
    "fork": false,
    "stars": 0,
-   "pushed_at": "2025-10-09T00:00:00Z",
-   "language": "HTML",
-   "color": "#e34c26",
+   "pushed_at": "2026-04-04T13:32:04Z",
+   "language": null,
+   "color": null,
+   "topics": []
+  },
+  "hotel-frontend": {
+   "description": "Frontend for hospitality ",
+   "url": "https://github.com/Migbar-Abera-Shibru/hotel-frontend",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-04-04T13:30:55Z",
+   "language": "TypeScript",
+   "color": "#3178c6",
    "topics": []
   },
   "agentic-credit-scoring": {
@@ -103,9 +250,235 @@
    "url": "https://github.com/Migbar-Abera-Shibru/agentic-credit-scoring",
    "fork": false,
    "stars": 0,
-   "pushed_at": "2025-11-24T00:00:00Z",
+   "pushed_at": "2025-11-24T05:59:32Z",
    "language": "Python",
    "color": "#3572A5",
+   "topics": []
+  },
+  "eng-amharic-transcriber": {
+   "description": "An app that transcribes Amharic voice/test to English and the other way around.",
+   "url": "https://github.com/Migbar-Abera-Shibru/eng-amharic-transcriber",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-10-09T11:36:18Z",
+   "language": "HTML",
+   "color": "#e34c26",
+   "topics": []
+  },
+  "AutoCode-Review-Optimizer": {
+   "description": "Is an automated system, often powered by AI, that analyzes source code to improve its quality, performance, and adherence to standards",
+   "url": "https://github.com/Migbar-Abera-Shibru/AutoCode-Review-Optimizer",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-10-09T11:08:24Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": [
+    "crewai",
+    "ollama",
+    "python",
+    "streamlit"
+   ]
+  },
+  "marketmuse-rag-assistant": {
+   "description": "This is a rag assistant, using langchain, groq api and and vector store.",
+   "url": "https://github.com/Migbar-Abera-Shibru/marketmuse-rag-assistant",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-10-09T11:04:52Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "BusAdv-fronend": {
+   "description": "BusAdv (Business Advisor) is a smart web application(Chatbot) that helps business owners make better decisions through AI-powered insights, project organization, and automated scheduling.",
+   "url": "https://github.com/Migbar-Abera-Shibru/BusAdv-fronend",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-10-09T10:55:07Z",
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "topics": [
+    "context-api",
+    "react-router",
+    "reactjs",
+    "tailwindcss"
+   ]
+  },
+  "BusAdv-Backend": {
+   "description": "BusAdv (Business Advisor) is an AI-powered backend system designed to help  business owners get practical insights, schedule management, and document handling in one place. This backend powers the chatbot and dashboard features, managing user interactions, storing data, and integrating with external tools. This is the backend for BusAdv Frontend.",
+   "url": "https://github.com/Migbar-Abera-Shibru/BusAdv-Backend",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-10-09T10:27:27Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": [
+    "azureopenai",
+    "langchain",
+    "mysql",
+    "pineconedb",
+    "python"
+   ]
+  },
+  "sentiment-classifier": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/sentiment-classifier",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-06-27T18:05:46Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "medical_chatbot": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/medical_chatbot",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-04-03T10:02:56Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "NewchatBot": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/NewchatBot",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-01-28T14:16:34Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "Chatbot1": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/Chatbot1",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-01-28T14:15:39Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "BusAdvisor": {
+   "description": "A business advisor AI system using Azure openAI",
+   "url": "https://github.com/Migbar-Abera-Shibru/BusAdvisor",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2025-01-28T14:13:38Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "LeetCodeProblems": {
+   "description": "These are the python implementations of Leet code problems and their explanations",
+   "url": "https://github.com/Migbar-Abera-Shibru/LeetCodeProblems",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2024-11-04T14:43:56Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "Wordpress-Websites": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/Wordpress-Websites",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2024-08-17T11:17:47Z",
+   "language": null,
+   "color": null,
+   "topics": []
+  },
+  "Portfolio-Headstarters": {
+   "description": "This is a portfolio project which is done on the fellowship when participating on Headstarters",
+   "url": "https://github.com/Migbar-Abera-Shibru/Portfolio-Headstarters",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2024-07-26T20:37:51Z",
+   "language": "SCSS",
+   "color": "#c6538c",
+   "topics": []
+  },
+  "Linear-Regression": {
+   "description": "Simple Linear Regression for ML project",
+   "url": "https://github.com/Migbar-Abera-Shibru/Linear-Regression",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2024-04-01T10:05:01Z",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "topics": []
+  },
+  "DeepMedScan": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/DeepMedScan",
+   "fork": true,
+   "stars": 0,
+   "pushed_at": "2024-02-24T20:44:54Z",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "topics": []
+  },
+  "Reinforcement-Learning-Assignment-1": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/Reinforcement-Learning-Assignment-1",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2023-11-11T19:06:29Z",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "topics": []
+  },
+  "AI-Assignments": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/AI-Assignments",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2023-11-11T18:35:18Z",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "topics": []
+  },
+  "sample1": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/sample1",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2023-07-22T13:00:02Z",
+   "language": "C++",
+   "color": "#f34b7d",
+   "topics": []
+  },
+  "sample_Add_tax": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/sample_Add_tax",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2022-08-21T14:52:05Z",
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "topics": []
+  },
+  "Anbabi-online-book-shopping": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/Anbabi-online-book-shopping",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2022-08-11T18:37:46Z",
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "topics": []
+  },
+  "orange-digital-center-personal-remaking": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/orange-digital-center-personal-remaking",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2022-08-08T08:54:14Z",
+   "language": "CSS",
+   "color": "#663399",
    "topics": []
   }
  },
@@ -159,11 +532,11 @@
    },
    {
     "date": "2025-12-18",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2025-12-19",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2025-12-20",
@@ -185,7 +558,7 @@
    },
    {
     "date": "2025-12-24",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2025-12-25",
@@ -275,7 +648,7 @@
    },
    {
     "date": "2026-01-14",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-01-15",
@@ -463,7 +836,7 @@
    },
    {
     "date": "2026-02-27",
-    "count": 5
+    "count": 0
    },
    {
     "date": "2026-02-28",
@@ -545,7 +918,7 @@
    },
    {
     "date": "2026-03-18",
-    "count": 8
+    "count": 0
    },
    {
     "date": "2026-03-19",
@@ -617,7 +990,7 @@
    },
    {
     "date": "2026-04-04",
-    "count": 0
+    "count": 4
    }
   ],
   [
@@ -823,7 +1196,7 @@
    },
    {
     "date": "2026-05-22",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-05-23",
@@ -897,7 +1270,7 @@
    },
    {
     "date": "2026-06-08",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-06-09",
@@ -905,7 +1278,7 @@
    },
    {
     "date": "2026-06-10",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-06-11",
@@ -969,7 +1342,7 @@
    },
    {
     "date": "2026-06-25",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-06-26",
@@ -987,49 +1360,49 @@
    },
    {
     "date": "2026-06-29",
-    "count": 1
-   },
-   {
-    "date": "2026-06-30",
-    "count": 2
-   },
-   {
-    "date": "2026-07-01",
-    "count": 12
-   },
-   {
-    "date": "2026-07-02",
-    "count": 6
-   },
-   {
-    "date": "2026-07-03",
     "count": 0
    },
    {
-    "date": "2026-07-04",
+    "date": "2026-06-30",
+    "count": 3
+   },
+   {
+    "date": "2026-07-01",
+    "count": 0
+   },
+   {
+    "date": "2026-07-02",
     "count": 4
+   },
+   {
+    "date": "2026-07-03",
+    "count": 1
+   },
+   {
+    "date": "2026-07-04",
+    "count": 0
    }
   ],
   [
    {
     "date": "2026-07-05",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-07-06",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-07-07",
-    "count": 4
+    "count": 0
    },
    {
     "date": "2026-07-08",
-    "count": 1
+    "count": 6
    },
    {
     "date": "2026-07-09",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-07-10",
@@ -1037,21 +1410,21 @@
    },
    {
     "date": "2026-07-11",
-    "count": 2
+    "count": 0
    }
   ],
   [
    {
     "date": "2026-07-12",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-07-13",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-07-14",
-    "count": 5
+    "count": 0
    },
    {
     "date": "2026-07-15",
@@ -1059,7 +1432,7 @@
    },
    {
     "date": "2026-07-16",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-07-17",
@@ -1077,33 +1450,33 @@
    },
    {
     "date": "2026-07-20",
-    "count": 4
+    "count": 0
    },
    {
     "date": "2026-07-21",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-07-22",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-07-23",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-07-24",
-    "count": 1
+    "count": 19
    },
    {
     "date": "2026-07-25",
-    "count": 0
+    "count": 3
    }
   ],
   [
    {
     "date": "2026-07-26",
-    "count": 9
+    "count": 0
    },
    {
     "date": "2026-07-27",
@@ -1111,7 +1484,7 @@
    },
    {
     "date": "2026-07-28",
-    "count": 2
+    "count": 7
    },
    {
     "date": "2026-07-29",
@@ -1119,7 +1492,7 @@
    },
    {
     "date": "2026-07-30",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-07-31",
@@ -1127,25 +1500,25 @@
    },
    {
     "date": "2026-08-01",
-    "count": 0
+    "count": 4
    }
   ],
   [
    {
     "date": "2026-08-02",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-08-03",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-08-04",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-08-05",
-    "count": 3
+    "count": 1
    },
    {
     "date": "2026-08-06",
@@ -1157,7 +1530,7 @@
    },
    {
     "date": "2026-08-08",
-    "count": 0
+    "count": 1
    }
   ],
   [
@@ -1171,37 +1544,37 @@
    },
    {
     "date": "2026-08-11",
-    "count": 2
+    "count": 5
    },
    {
     "date": "2026-08-12",
-    "count": 4
+    "count": 3
    },
    {
     "date": "2026-08-13",
-    "count": 1
-   },
-   {
-    "date": "2026-08-14",
     "count": 0
    },
    {
+    "date": "2026-08-14",
+    "count": 6
+   },
+   {
     "date": "2026-08-15",
-    "count": 5
+    "count": 0
    }
   ],
   [
    {
     "date": "2026-08-16",
-    "count": 1
+    "count": 19
    },
    {
     "date": "2026-08-17",
-    "count": 6
+    "count": 2
    },
    {
     "date": "2026-08-18",
-    "count": 3
+    "count": 1
    },
    {
     "date": "2026-08-19",
@@ -1209,15 +1582,15 @@
    },
    {
     "date": "2026-08-20",
-    "count": 2
+    "count": 5
    },
    {
     "date": "2026-08-21",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-08-22",
-    "count": 1
+    "count": 2
    }
   ],
   [
@@ -1227,23 +1600,23 @@
    },
    {
     "date": "2026-08-24",
-    "count": 5
-   },
-   {
-    "date": "2026-08-25",
-    "count": 0
-   },
-   {
-    "date": "2026-08-26",
-    "count": 2
-   },
-   {
-    "date": "2026-08-27",
     "count": 1
    },
    {
-    "date": "2026-08-28",
+    "date": "2026-08-25",
+    "count": 1
+   },
+   {
+    "date": "2026-08-26",
     "count": 0
+   },
+   {
+    "date": "2026-08-27",
+    "count": 0
+   },
+   {
+    "date": "2026-08-28",
+    "count": 1
    },
    {
     "date": "2026-08-29",
@@ -1253,61 +1626,61 @@
   [
    {
     "date": "2026-08-30",
-    "count": 3
+    "count": 1
    },
    {
     "date": "2026-08-31",
-    "count": 0
-   },
-   {
-    "date": "2026-09-01",
     "count": 4
    },
    {
+    "date": "2026-09-01",
+    "count": 5
+   },
+   {
     "date": "2026-09-02",
-    "count": 6
+    "count": 2
    },
    {
     "date": "2026-09-03",
-    "count": 0
+    "count": 5
    },
    {
     "date": "2026-09-04",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-09-05",
-    "count": 2
+    "count": 4
    }
   ],
   [
    {
     "date": "2026-09-06",
-    "count": 2
+    "count": 1
    },
    {
     "date": "2026-09-07",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-09-08",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-09-09",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-09-10",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-09-11",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-09-12",
-    "count": 0
+    "count": 3
    }
   ],
   [
@@ -1317,53 +1690,53 @@
    },
    {
     "date": "2026-09-14",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-09-15",
-    "count": 2
+    "count": 1
    },
    {
     "date": "2026-09-16",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-09-17",
-    "count": 2
+    "count": 3
    },
    {
     "date": "2026-09-18",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-09-19",
-    "count": 0
+    "count": 1
    }
   ],
   [
    {
     "date": "2026-09-20",
-    "count": 0
+    "count": 5
    },
    {
     "date": "2026-09-21",
-    "count": 3
-   },
-   {
-    "date": "2026-09-22",
-    "count": 0
-   },
-   {
-    "date": "2026-09-23",
     "count": 1
    },
    {
+    "date": "2026-09-22",
+    "count": 1
+   },
+   {
+    "date": "2026-09-23",
+    "count": 2
+   },
+   {
     "date": "2026-09-24",
-    "count": 6
+    "count": 1
    },
    {
     "date": "2026-09-25",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-09-26",
@@ -1373,15 +1746,15 @@
   [
    {
     "date": "2026-09-27",
-    "count": 1
-   },
-   {
-    "date": "2026-09-28",
     "count": 0
    },
    {
+    "date": "2026-09-28",
+    "count": 3
+   },
+   {
     "date": "2026-09-29",
-    "count": 1
+    "count": 2
    },
    {
     "date": "2026-09-30",
@@ -1389,15 +1762,15 @@
    },
    {
     "date": "2026-10-01",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-10-02",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-10-03",
-    "count": 0
+    "count": 3
    }
   ],
   [
@@ -1407,11 +1780,11 @@
    },
    {
     "date": "2026-10-05",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-10-06",
-    "count": 6
+    "count": 2
    },
    {
     "date": "2026-10-07",
@@ -1419,11 +1792,11 @@
    },
    {
     "date": "2026-10-08",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-10-09",
-    "count": 5
+    "count": 0
    },
    {
     "date": "2026-10-10",
@@ -1441,11 +1814,11 @@
    },
    {
     "date": "2026-10-13",
-    "count": 5
+    "count": 0
    },
    {
     "date": "2026-10-14",
-    "count": 10
+    "count": 1
    },
    {
     "date": "2026-10-15",
@@ -1453,11 +1826,11 @@
    },
    {
     "date": "2026-10-16",
-    "count": 9
+    "count": 2
    },
    {
     "date": "2026-10-17",
-    "count": 0
+    "count": 1
    }
   ],
   [
@@ -1475,15 +1848,15 @@
    },
    {
     "date": "2026-10-21",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-10-22",
-    "count": 0
+    "count": 6
    },
    {
     "date": "2026-10-23",
-    "count": 0
+    "count": 9
    },
    {
     "date": "2026-10-24",
@@ -1493,23 +1866,23 @@
   [
    {
     "date": "2026-10-25",
-    "count": 4
+    "count": 0
    },
    {
     "date": "2026-10-26",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-10-27",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-10-28",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-10-29",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-10-30",
@@ -1527,11 +1900,11 @@
    },
    {
     "date": "2026-11-02",
-    "count": 2
+    "count": 4
    },
    {
     "date": "2026-11-03",
-    "count": 0
+    "count": 4
    },
    {
     "date": "2026-11-04",
@@ -1539,25 +1912,25 @@
    },
    {
     "date": "2026-11-05",
-    "count": 2
+    "count": 3
    },
    {
     "date": "2026-11-06",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-11-07",
-    "count": 2
+    "count": 4
    }
   ],
   [
    {
     "date": "2026-11-08",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-11-09",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-11-10",
@@ -1565,11 +1938,11 @@
    },
    {
     "date": "2026-11-11",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-11-12",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-11-13",
@@ -1577,29 +1950,29 @@
    },
    {
     "date": "2026-11-14",
-    "count": 2
+    "count": 0
    }
   ],
   [
    {
     "date": "2026-11-15",
-    "count": 2
-   },
-   {
-    "date": "2026-11-16",
-    "count": 2
-   },
-   {
-    "date": "2026-11-17",
     "count": 0
    },
    {
+    "date": "2026-11-16",
+    "count": 3
+   },
+   {
+    "date": "2026-11-17",
+    "count": 1
+   },
+   {
     "date": "2026-11-18",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-11-19",
-    "count": 10
+    "count": 0
    },
    {
     "date": "2026-11-20",
@@ -1607,7 +1980,7 @@
    },
    {
     "date": "2026-11-21",
-    "count": 3
+    "count": 0
    }
   ],
   [
@@ -1617,11 +1990,11 @@
    },
    {
     "date": "2026-11-23",
-    "count": 0
+    "count": 3
    },
    {
     "date": "2026-11-24",
-    "count": 1
+    "count": 2
    },
    {
     "date": "2026-11-25",
@@ -1633,17 +2006,17 @@
    },
    {
     "date": "2026-11-27",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-11-28",
-    "count": 1
+    "count": 0
    }
   ],
   [
    {
     "date": "2026-11-29",
-    "count": 6
+    "count": 0
    },
    {
     "date": "2026-11-30",
@@ -1655,11 +2028,11 @@
    },
    {
     "date": "2026-12-02",
-    "count": 1
+    "count": 2
    },
    {
     "date": "2026-12-03",
-    "count": 1
+    "count": 3
    },
    {
     "date": "2026-12-04",
@@ -1673,15 +2046,15 @@
   [
    {
     "date": "2026-12-06",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-12-07",
-    "count": 4
+    "count": 3
    },
    {
     "date": "2026-12-08",
-    "count": 6
+    "count": 2
    },
    {
     "date": "2026-12-09",
@@ -1689,18 +2062,14 @@
    },
    {
     "date": "2026-12-10",
-    "count": 1
+    "count": 3
    },
    {
     "date": "2026-12-11",
-    "count": 7
-   },
-   {
-    "date": "2026-12-12",
     "count": 1
    }
   ]
  ],
  "total_contributions": 291,
- "generated_at": "2026-12-12T00:00:00+00:00"
+ "generated_at": "2026-12-11T22:19:26+00:00"
 }
