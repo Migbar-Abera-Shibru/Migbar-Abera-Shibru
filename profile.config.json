@@ -1,0 +1,59 @@
+{
+  "username": "Migbar-Abera-Shibru",
+  "name": "Migbar Abera Shibru",
+  "initials": "MA",
+  "location": "Addis Ababa, Ethiopia",
+  "timezone_label": "UTC+3",
+  "headline": "Software engineer turning AI research into tools people actually use, from Amharic NLP to agent planning.",
+  "roles": [
+    "AI/ML engineer",
+    "full-stack builder",
+    "competitive programmer",
+    "researcher · multimodal NLP"
+  ],
+  "chips": [
+    "BSc Software Eng · AAU",
+    "Very Great Distinction",
+    "A2SV",
+    "Codeforces 1700"
+  ],
+
+  "show_stars": false,
+  "show_followers": false,
+  "exclude_languages": [],
+
+  "featured": [
+    { "repo": "hyperflow-ai", "tag": "agent planning",
+      "blurb": "Schema-aware hypergraph planner that turns sequential, trial-and-error tool use into parallelizable execution graphs." },
+    { "repo": "CGAWM", "tag": "research · multi-agent RL",
+      "blurb": "Curriculum-Guided Adversarial World Model for sample-efficient multi-agent reinforcement learning. Code and data for reproducibility." },
+    { "repo": "codeplus", "tag": "developer analytics",
+      "blurb": "Turns a GitHub username into a shareable developer intelligence report: the insights raw GitHub data never surfaces." },
+    { "repo": "BusAdv-Backend", "tag": "LLM backend",
+      "blurb": "AI business advisor backend: practical insights, scheduling and document handling. LangChain, Azure OpenAI, Pinecone, MySQL." },
+    { "repo": "eng-amharic-transcriber", "tag": "Amharic NLP",
+      "blurb": "Transcribes and translates Amharic speech and text to English, and back." },
+    { "repo": "agentic-credit-scoring", "tag": "explainable AI",
+      "blurb": "Credit scoring that predicts financial distress and explains its decisions." }
+  ],
+
+  "competitive": {
+    "codeforces_handle": "",
+    "codeforces_rating_fallback": 1700,
+    "highlights": [
+      { "mark": "2nd", "text": "Ethiopian Collegiate Programming Contest" },
+      { "mark": "Q", "text": "Qualified for the Arab Collegiate Programming Contest" },
+      { "mark": "#1", "text": "Top student of my A2SV cohort, mentoring peers" },
+      { "mark": "T", "text": "Trainer at the AAU competitive programming club" }
+    ]
+  },
+
+  "now": [
+    "Building hyperflow-ai: hypergraph-based agent planning",
+    "Researching sample-efficient multi-agent RL"
+  ],
+  "north_star": [
+    "AI for crop growth that improves farmers' lives",
+    "Smarter taxi allocation for Addis Ababa"
+  ]
+}

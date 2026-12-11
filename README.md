@@ -1,28 +1,57 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=migbar-abera-shibru"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=migbar-abera-shibru&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=migbar-abera-shibru&mode=dark&v=2026-11-11" width="100%" alt="Migbar Abera Shibru's repositories as a metro map, one line per language" />
-</picture></a>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Migbar Abera Shibru: AI/ML engineer, full-stack builder and competitive programmer from Addis Ababa">
+</p>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+<p align="center">
+  <a href="https://migbar-abera-portfolio-bf47101xm-migbar-abera-shibrus-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/migbar-abera-shibru/"><img src="https://img.shields.io/badge/LinkedIn-0a1020?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Migbar-Abera-Shibru?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-0a1020?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=migbar-abera-shibru&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=migbar-abera-shibru&mode=dark&v=2026-11-11" width="100%" alt="About Migbar Abera Shibru: AI/ML Engineer" />
-</picture>
+### About
 
-<a href="https://github.com/Migbar-Abera-Shibru/BusAdv-Backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=0&r=BusAdv-Backend&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=0&r=BusAdv-Backend&mode=dark&v=2026-11-11" width="49%" alt="BusAdv-Backend: BusAdv (Business Advisor) is an AI-powered backend system designed to help  business owners get practical insights, schedule management, and document handling in one place. This backend powers the chatbot and dashboard features, managing user interactions, storing data, and integrating with external tools. This is the backend for BusAdv Frontend." /></picture></a> <a href="https://github.com/Migbar-Abera-Shibru/marketmuse-rag-assistant"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=1&r=marketmuse-rag-assistant&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=1&r=marketmuse-rag-assistant&mode=dark&v=2026-11-11" width="49%" alt="marketmuse-rag-assistant: This is a rag assistant, using langchain, groq api and and vector store." /></picture></a>
-<a href="https://github.com/Migbar-Abera-Shibru/agentic-credit-scoring"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=2&r=agentic-credit-scoring&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=2&r=agentic-credit-scoring&mode=dark&v=2026-11-11" width="49%" alt="agentic-credit-scoring: A simple credit scoring system that predicts financial distress with explainable AI capabilities." /></picture></a> <a href="https://github.com/Migbar-Abera-Shibru/focos"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=3&r=focos&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=migbar-abera-shibru&i=3&r=focos&mode=dark&v=2026-11-11" width="49%" alt="focos: A personal focus intelligence system that starts with Pomodoro and evolves into an adaptive productivity operating system." /></picture></a>
+I'm a software engineer from Addis Ababa who likes taking research ideas all the way to something people can use.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=migbar-abera-shibru&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=migbar-abera-shibru&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, Jupyter Notebook, TypeScript, CSS, JavaScript, C++" />
-</picture>
+- 🎓 **BSc Software Engineering, Addis Ababa University.** Very Great Distinction, top 3 of 120+ in the department
+- 🔬 **Research:** cross-lingual and multimodal sentiment analysis; sample-efficient multi-agent RL ([CGAWM](https://github.com/Migbar-Abera-Shibru/CGAWM))
+- 🛠️ **Industry:** booking platform for golf-simulator venues (BirdieGrow), an ERPNext procurement system, AAWSA
+- 🧰 **Usually reaching for:** Python, TypeScript, React, LangChain, Azure OpenAI, Pinecone, Ollama, CrewAI, MySQL
+- 🥋 **Off the keyboard:** Taekwondo black belt, chess, and tricking (I helped get it started in Ethiopia)
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=migbar-abera-shibru&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=migbar-abera-shibru&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="Contributions, active days, streaks and public repositories">
+</p>
 
-<a href="https://github.com/migbar-abera-shibru">GitHub</a> · <a href="https://migbar-abera-portfolio-bf47101xm-migbar-abera-shibrus-projects.vercel.app/">Website</a>
+<p align="center">
+  <img src="assets/calendar.svg" width="100%" alt="Contribution calendar for the last year">
+</p>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=migbar-abera-shibru">GitSkins</a></sub>
+### Featured work
+
+<!-- projects:start -->
+<p align="center">
+  <a href="https://github.com/Migbar-Abera-Shibru/hyperflow-ai"><img src="assets/project-1.svg" width="49%" alt="hyperflow-ai"></a>
+  <a href="https://github.com/Migbar-Abera-Shibru/CGAWM"><img src="assets/project-2.svg" width="49%" alt="CGAWM"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Migbar-Abera-Shibru/codeplus"><img src="assets/project-3.svg" width="49%" alt="codeplus"></a>
+  <a href="https://github.com/Migbar-Abera-Shibru/BusAdv-Backend"><img src="assets/project-4.svg" width="49%" alt="BusAdv-Backend"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Migbar-Abera-Shibru/eng-amharic-transcriber"><img src="assets/project-5.svg" width="49%" alt="eng-amharic-transcriber"></a>
+  <a href="https://github.com/Migbar-Abera-Shibru/agentic-credit-scoring"><img src="assets/project-6.svg" width="49%" alt="agentic-credit-scoring"></a>
+</p>
+<!-- projects:end -->
+
+<p align="center">
+  <img src="assets/languages.svg" width="100%" alt="Language breakdown across public repositories">
+</p>
+
+<p align="center">
+  <img src="assets/competitive.svg" width="49%" alt="Competitive programming record">
+  <img src="assets/now.svg" width="49%" alt="Current focus and long-term goals">
+</p>
+
+<p align="center">
+  <sub>Cards are self-hosted SVGs, refreshed daily by <a href=".github/workflows/profile.yml">a GitHub Action</a> · edit <a href="profile.config.json"><code>profile.config.json</code></a> to change them</sub>
+</p>
