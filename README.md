@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Migbar Abera Shibru: AI/ML engineer, full-stack builder and competitive programmer from Addis Ababa">
+  <img src="assets/hero.svg" width="100%" alt="Migbar Abera Shibru: AI/ML engineer building agentic LLM systems, from Addis Ababa">
 </p>
 
 <p align="center">
-  <a href="https://migbar-abera-portfolio-bf47101xm-migbar-abera-shibrus-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://migbar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/migbar-abera-shibru/"><img src="https://img.shields.io/badge/LinkedIn-0a1020?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/Migbar-Abera-Shibru?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-0a1020?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
 ### About
 
-I'm a software engineer from Addis Ababa who likes taking research ideas all the way to something people can use.
+I'm an AI engineer from Addis Ababa. I build LLM systems that people use every day, and I measure what they change.
 
-- 🎓 **BSc Software Engineering, Addis Ababa University.** Very Great Distinction, top 3 of 120+ in the department
-- 🔬 **Research:** cross-lingual and multimodal sentiment analysis; sample-efficient multi-agent RL ([CGAWM](https://github.com/Migbar-Abera-Shibru/CGAWM))
-- 🛠️ **Industry:** booking platform for golf-simulator venues (BirdieGrow), an ERPNext procurement system, AAWSA
+- 🎓 **MSc Artificial Intelligence, Addis Ababa University** (2026) · **BSc Software Engineering, AASTU** (2022)
+- 💼 **AI Engineer at TES LLC:** AI document automation for solar inspection reporting, cutting a batch of 30 reports from about 4 hours to about 50 minutes
+- 🔬 **Research:** sample-efficient multi-agent RL, my MSc thesis ([CGAWM](https://github.com/Migbar-Abera-Shibru/CGAWM))
+- 🛠️ **Also built:** multi-agent LLM workflows over SQL and vector search (Ethioco Consulting), an ERPNext procurement system for a construction company
 - 🧰 **Usually reaching for:** Python, TypeScript, React, LangChain, Azure OpenAI, Pinecone, Ollama, CrewAI, MySQL
-- 🥋 **Off the keyboard:** Taekwondo black belt, chess, and tricking (I helped get it started in Ethiopia)
 
 <p align="center">
   <img src="assets/stats.svg" width="100%" alt="Contributions, active days, streaks and public repositories">
@@ -48,8 +48,7 @@ I'm a software engineer from Addis Ababa who likes taking research ideas all the
 </p>
 
 <p align="center">
-  <img src="assets/competitive.svg" width="49%" alt="Competitive programming record">
-  <img src="assets/now.svg" width="49%" alt="Current focus and long-term goals">
+  <img src="assets/now.svg" width="49%" alt="Current focus">
 </p>
 
 <p align="center">

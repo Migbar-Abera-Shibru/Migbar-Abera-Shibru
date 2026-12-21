@@ -692,8 +692,9 @@ def card_now(cfg: dict, updated: str) -> str:
         )
         y += 32
     y += 18
-    o.append(f'<line x1="48" y1="{y - 22}" x2="{W - 48}" y2="{y - 22}" stroke="{BORDER}" stroke-dasharray="10 12"/>')
-    o.append(f'<text x="48" y="{y + 10}" class="mono fi" font-size="13" letter-spacing="4" fill="{MUTED}">NORTH STAR</text>')
+    if cfg.get("north_star"):
+        o.append(f'<line x1="48" y1="{y - 22}" x2="{W - 48}" y2="{y - 22}" stroke="{BORDER}" stroke-dasharray="10 12"/>')
+        o.append(f'<text x="48" y="{y + 10}" class="mono fi" font-size="13" letter-spacing="4" fill="{MUTED}">NORTH STAR</text>')
     y += 50
     for i, t in enumerate(cfg.get("north_star", [])[:3]):
         o.append(
