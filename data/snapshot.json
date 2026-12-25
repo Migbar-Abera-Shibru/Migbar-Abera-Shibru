@@ -122,6 +122,19 @@
   }
  ],
  "repos": {
+  "Migbar-Abera-Shibru": {
+   "description": "Config files for my GitHub profile.",
+   "url": "https://github.com/Migbar-Abera-Shibru/Migbar-Abera-Shibru",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-12-24T10:35:54Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
   "imci-hew": {
    "description": "",
    "url": "https://github.com/Migbar-Abera-Shibru/imci-hew",
@@ -131,19 +144,6 @@
    "language": "Python",
    "color": "#3572A5",
    "topics": []
-  },
-  "Migbar-Abera-Shibru": {
-   "description": "Config files for my GitHub profile.",
-   "url": "https://github.com/Migbar-Abera-Shibru/Migbar-Abera-Shibru",
-   "fork": false,
-   "stars": 0,
-   "pushed_at": "2026-12-23T10:21:06Z",
-   "language": "Python",
-   "color": "#3572A5",
-   "topics": [
-    "config",
-    "github-config"
-   ]
   },
   "eng-amharic-transcriber": {
    "description": "An app that transcribes Amharic voice/test to English and the other way around.",
@@ -2072,10 +2072,14 @@
    },
    {
     "date": "2026-12-24",
+    "count": 2
+   },
+   {
+    "date": "2026-12-25",
     "count": 0
    }
   ]
  ],
- "total_contributions": 308,
- "generated_at": "2026-12-24T10:35:53+00:00"
+ "total_contributions": 310,
+ "generated_at": "2026-12-25T10:44:37+00:00"
 }
