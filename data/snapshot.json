@@ -8,12 +8,12 @@
   {
    "name": "Python",
    "color": "#3572A5",
-   "bytes": 39307797
+   "bytes": 39330472
   },
   {
    "name": "Jupyter Notebook",
    "color": "#DA5B0B",
-   "bytes": 2653600
+   "bytes": 2663132
   },
   {
    "name": "TypeScript",
@@ -122,6 +122,29 @@
   }
  ],
  "repos": {
+  "imci-hew": {
+   "description": "",
+   "url": "https://github.com/Migbar-Abera-Shibru/imci-hew",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-12-26T17:52:05Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": []
+  },
+  "Migbar-Abera-Shibru": {
+   "description": "Config files for my GitHub profile.",
+   "url": "https://github.com/Migbar-Abera-Shibru/Migbar-Abera-Shibru",
+   "fork": false,
+   "stars": 0,
+   "pushed_at": "2026-12-26T10:14:08Z",
+   "language": "Python",
+   "color": "#3572A5",
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
   "eng-amharic-transcriber": {
    "description": "An app that transcribes Amharic voice/test to English and the other way around.",
    "url": "https://github.com/Migbar-Abera-Shibru/eng-amharic-transcriber",
@@ -130,29 +153,6 @@
    "pushed_at": "2026-12-25T20:08:46Z",
    "language": "HTML",
    "color": "#e34c26",
-   "topics": []
-  },
-  "Migbar-Abera-Shibru": {
-   "description": "Config files for my GitHub profile.",
-   "url": "https://github.com/Migbar-Abera-Shibru/Migbar-Abera-Shibru",
-   "fork": false,
-   "stars": 0,
-   "pushed_at": "2026-12-25T10:44:38Z",
-   "language": "Python",
-   "color": "#3572A5",
-   "topics": [
-    "config",
-    "github-config"
-   ]
-  },
-  "imci-hew": {
-   "description": "",
-   "url": "https://github.com/Migbar-Abera-Shibru/imci-hew",
-   "fork": false,
-   "stars": 0,
-   "pushed_at": "2026-12-23T17:08:35Z",
-   "language": "Python",
-   "color": "#3572A5",
    "topics": []
   },
   "hyperflow-ai": {
@@ -493,36 +493,6 @@
   }
  },
  "weeks": [
-  [
-   {
-    "date": "2025-12-21",
-    "count": 0
-   },
-   {
-    "date": "2025-12-22",
-    "count": 0
-   },
-   {
-    "date": "2025-12-23",
-    "count": 0
-   },
-   {
-    "date": "2025-12-24",
-    "count": 1
-   },
-   {
-    "date": "2025-12-25",
-    "count": 0
-   },
-   {
-    "date": "2025-12-26",
-    "count": 0
-   },
-   {
-    "date": "2025-12-27",
-    "count": 0
-   }
-  ],
   [
    {
     "date": "2025-12-28",
@@ -2080,10 +2050,16 @@
    },
    {
     "date": "2026-12-26",
+    "count": 2
+   }
+  ],
+  [
+   {
+    "date": "2026-12-27",
     "count": 0
    }
   ]
  ],
- "total_contributions": 310,
- "generated_at": "2026-12-26T10:14:07+00:00"
+ "total_contributions": 312,
+ "generated_at": "2026-12-27T10:27:49+00:00"
 }
